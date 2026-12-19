@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>com.hangstudio.app</string>
+    <key>CFBundleName</key><string>Hằng Studio</string>
+    <key>CFBundleDisplayName</key><string>Hằng Studio</string>
+    <key>CFBundleExecutable</key><string>HangStudio</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.video</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSCameraUsageDescription</key><string>Hằng Studio cần dùng camera để hiện khung webcam trong video.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>Hằng Studio cần thu tiếng phát ra trong máy (kể cả tiếng người bên kia cuộc gọi) để ghi vào video.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Hằng Studio cần dùng micro để ghi giọng nói vào video.</string>
+</dict>
+</plist>
