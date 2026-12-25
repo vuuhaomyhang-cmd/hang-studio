@@ -2,7 +2,8 @@ import Foundation
 
 enum Storage {
     static var folder: URL {
-        let u = FileManager.default.urls(for: .moviesDirectory, in: .userDomainMask)[0]
+        // Video lưu ở Desktop/Hang Studio (chị chọn 25/12)
+        let u = FileManager.default.urls(for: .desktopDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("Hang Studio", isDirectory: true)
         try? FileManager.default.createDirectory(at: u, withIntermediateDirectories: true)
         return u

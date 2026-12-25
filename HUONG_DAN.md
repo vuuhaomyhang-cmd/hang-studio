@@ -27,7 +27,7 @@ Chuột phải icon app trên Dock > Tuỳ chọn > **Giữ trong Dock**.
 **⌘⇧R** bắt đầu / dừng quay, dùng được cả khi app không ở phía trước. Biểu tượng trên thanh menu cũng có nút Dừng quay.
 
 ## Video và ảnh lưu ở đâu
-Video: `~/Movies/Hang Studio/` (mở nhanh bằng nút "Mở thư mục" trong app hoặc "Mở thư mục video" ở menu bar). Ảnh chụp xem thử nằm trong thư mục con `Anh chup`. Tab Thư viện cho xem lại, hiện trong Finder, xoá vào Thùng rác.
+Video: `~/Desktop/Hang Studio/` (mở nhanh bằng nút "Mở thư mục" trong app hoặc "Mở thư mục video" ở menu bar). Ảnh chụp xem thử nằm trong thư mục con `Anh chup`. Tab Thư viện cho xem lại, hiện trong Finder, xoá vào Thùng rác.
 
 ## Chấm tím / cam trên thanh menu
 Đó là chỉ báo quyền riêng tư của macOS (đang dùng micro/camera/quay màn hình), không ẩn được. Muốn video không có thanh menu thì bật tuỳ chọn **"Ẩn thanh menu macOS khỏi video"**.
